@@ -24,3 +24,5 @@
 2026-12-01 FIN-002投资判断两问已呈现，12-02沿用原题作Agent审查；未见新作答，计算仍为reviewed，投资判断为presented。
 
 2026-12-20 OPT-006 第2段：补充 FinFIRST 公开题 v1_1 的字段口径对照；原两问仍 presented，无新作答。
+
+12/29 FIN-002：用一次性回收额区分首年利润回报与项目NPV；原两问仍 presented，无新作答，计算仍 reviewed。
